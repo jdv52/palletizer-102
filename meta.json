@@ -9,7 +9,7 @@
     }
   ],
   "visibility": "private",
-  "url": "",
+  "url": "https://github.com/jdv52/palletizer-102",
   "description": "Service to autonomously pack pallets",
   "markdown_link": "README.md",
   "entrypoint": "dist/main",
